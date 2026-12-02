@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus Management System",
+  "description": "Full-stack Smart Campus Management System with Student Management, Lost & Found, Skill Sharing, Emergency Alerts, and downloadable Java Swing + MySQL JDBC project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
