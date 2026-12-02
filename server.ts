@@ -19,7 +19,7 @@ import { buildZipBuffer } from './server/zip.ts';
 
 dotenv.config();
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 const JAVA_ROOT = path.resolve(process.cwd(), 'smart-campus-java');
 
